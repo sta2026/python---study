@@ -1,33 +1,18 @@
 # python-study
 
-2학년 전공생의 파이썬 학습 기록 저장소입니다.
+파이썬 기초를 익히며 작성한 연습 코드와 NumPy 선형 회귀 실험을 담은 저장소입니다. 기초 문법을 익히고 알고리즘 문제 풀이로 이어가는 과정을 GitHub에 기록합니다.
 
----
+## 코드 찾기
 
-## 📖 소개
-파이썬 기초 문법을 학습하며,  
-직접 작성한 코드와 학습 내용을 정리하는 공간입니다.
+| 실행할 내용 | 파일 |
+|---|---|
+| 선형 회귀 학습·저장·예측·튜닝 메뉴 | [AI.py](Python%20Basics/AI.py) |
+| 임시 사본에서 튜닝 결과 재현 | [verify.py](verify.py) |
+| 리스트 조작과 반복문 | [lists_and_loops.py](exercises/lists_and_loops.py) |
+| 조건문, break, continue, while | [conditions_and_loop_control.py](exercises/conditions_and_loop_control.py) |
+| math와 datetime 불러오기 | [module_imports.py](exercises/module_imports.py) |
 
----
-
-## 📚 학습 기록 (계획 포함)
-- Day1: 출력, 변수, 입력
-- Day2: 연산자, 조건문 (이전 학습 파일은 Git 기록에 보관)
-- Day3: 조건문, 반복문, list 기초
-- Day4: 조건문, 반복문
-
----
-
-## 🎯 목표
-- 2026년 상반기까지 파이썬 기초 완주
-- 알고리즘 문제 풀이 시작
-- GitHub 잔디 꾸준히 유지
-
----
-
-## 🛠 사용 언어
-- ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-
+이전 Day1·Day2 연습은 커밋 `3b24faf`의 `Python Basics/`에 있습니다. 저장 모델과 튜닝 설정은 실행한 AI.py 옆에서 읽습니다.
 
 ## 러스의 이어받기 v0.1
 
@@ -37,10 +22,10 @@
 
 ### 작업을 옮길 때
 
-[이어받기 양식과 검증 예시](HANDOFF.md)에서 한 작업만 골라 채운다. 사용자가 확인한 원칙과 요약만 다음 공간의 첫 메시지에 붙인다. 사적 대화 원문, 비밀값, 전체 프로필, 임시 추측은 수집하지 않는다. 저장소에 접근할 수 있으면 파일·커밋·검증 결과와 대조한다. 접근할 수 없으면 전달받은 사실이라고 밝힌다. 모르는 과거는 모른다고 답한다.
+[이어받기 양식과 검증 예시](docs/task-handoff.md)에서 한 작업만 골라 채운다. 사용자가 확인한 원칙과 요약만 다음 공간의 첫 메시지에 붙인다. 사적 대화 원문, 비밀값, 전체 프로필, 임시 추측은 수집하지 않는다. 저장소에 접근할 수 있으면 파일·커밋·검증 결과와 대조한다. 접근할 수 없으면 전달받은 사실이라고 밝힌다. 모르는 과거는 모른다고 답한다.
 
 ## 같은 소스로 검증하기
 
 PowerShell에서 저장소 루트를 열고 NumPy가 설치된 Python으로 `python verify.py`를 실행한다. 새 환경에서는 같은 인터프리터로 `python -m pip install -r requirements.txt`를 먼저 실행한다. 이 PC에서 검증한 명령은 `& 'C:\coding.venv\Scripts\python.exe' .\verify.py`다.
 
-VS Code에서는 저장소 폴더를 열고 Python 확장의 **Python: Select Interpreter**에서 같은 Python을 고른 뒤 **Tasks: Run Test Task**에서 **AI 튜닝 검증**을 실행한다. 출력된 HEAD, 소스 해시, 두 RMSE와 현재 변경 상태(`git status -sb`)를 HANDOFF 요약에 사용한다.
+VS Code에서는 저장소 폴더를 열고 Python 확장의 **Python: Select Interpreter**에서 같은 Python을 고른 뒤 **Tasks: Run Test Task**에서 **AI 튜닝 검증**을 실행한다. 출력된 HEAD, 소스 해시, 두 RMSE와 현재 변경 상태(`git status -sb`)를 작업 요약에 사용한다.

@@ -26,6 +26,15 @@
 
 ## 같은 소스로 검증하기
 
-PowerShell에서 저장소 루트를 열고 NumPy가 설치된 Python으로 `python verify.py`를 실행한다. 새 환경에서는 같은 인터프리터로 `python -m pip install -r requirements.txt`를 먼저 실행한다. 이 PC에서 검증한 명령은 `& 'C:\coding.venv\Scripts\python.exe' .\verify.py`다.
+Git과 Python 3.14(64비트)가 설치된 새 Windows 환경에서는 PowerShell에서 다음을 실행한다. 가상환경을 활성화할 필요 없이 해당 Python을 직접 호출한다.
+
+```powershell
+git clone https://github.com/sta2026/python---study.git
+cd python---study
+py -3.14 -m venv .venv
+.\.venv\Scripts\python.exe -m pip --isolated install --index-url https://pypi.org/simple --only-binary=:all: -r requirements.txt
+.\.venv\Scripts\python.exe -m pip check
+.\.venv\Scripts\python.exe verify.py
+```
 
 VS Code에서는 저장소 폴더를 열고 Python 확장의 **Python: Select Interpreter**에서 같은 Python을 고른 뒤 **Tasks: Run Test Task**에서 **AI 튜닝 검증**을 실행한다. 출력된 HEAD, 소스 해시, 두 RMSE와 현재 변경 상태(`git status -sb`)를 작업 요약에 사용한다.

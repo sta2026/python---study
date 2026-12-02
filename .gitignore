@@ -2,3 +2,10 @@
 __pycache__/
 Python Basics/AI.model.json
 Python Basics/AI.tuning.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx

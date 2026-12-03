@@ -5,9 +5,28 @@
             "label": "AI 튜닝 검증",
             "type": "process",
             "command": "${command:python.interpreterPath}",
-            "args": ["${workspaceFolder}/verify.py"],
-            "options": { "cwd": "${workspaceFolder}" },
-            "group": { "kind": "test", "isDefault": true },
+            "args": [
+                "${workspaceFolder}/verify.py"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "group": {
+                "kind": "test",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "작업 상태 보기",
+            "type": "process",
+            "command": "${command:python.interpreterPath}",
+            "args": [
+                "${workspaceFolder}/work_status.py"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
             "problemMatcher": []
         }
     ]

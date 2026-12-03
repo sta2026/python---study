@@ -18,3 +18,7 @@ py -3.14 -m venv .venv
 VS Code에서는 저장소 폴더를 열고 Python 확장의 **Python: Select Interpreter**에서 같은 Python을 고른 뒤 **Tasks: Run Test Task**에서 **AI 튜닝 검증**을 실행한다.
 
 검사 대상은 [AI.py](Python%20Basics/AI.py)이며, 기대 결과는 [검증 기록](docs/task-handoff.md)에 있습니다.
+
+## 작업 상태 보기
+
+PowerShell에서 저장소 루트의 `py work_status.py`를 실행하거나 VS Code의 **Tasks: Run Task → 작업 상태 보기**를 선택한다. 저장소 경로, 커밋, 브랜치와 변경 파일을 로컬에서 표시한다. 원격 브랜치와의 비교는 마지막 동기화 기준이다.

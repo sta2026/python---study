@@ -2,6 +2,8 @@
 
 [![실험 재현 검증](https://github.com/sta2026/python-sketchbook/actions/workflows/verify-experiment.yml/badge.svg?branch=main)](https://github.com/sta2026/python-sketchbook/actions/workflows/verify-experiment.yml) [![사이트 배포](https://github.com/sta2026/python-sketchbook/actions/workflows/pages/pages-build-deployment/badge.svg?branch=gh-pages)](https://github.com/sta2026/python-sketchbook/actions/workflows/pages/pages-build-deployment)
 
+**언어 비율** · [Python 100%](https://api.github.com/repos/sta2026/python-sketchbook/languages) (GitHub 집계, 2026.12.06 기준)
+
 NumPy 선형 회귀 튜닝 실험의 설치 및 검증 방법입니다. 첫 배지는 실험 재현 검증, 두 번째 배지는 [작업 노트](https://sta2026.github.io/python-sketchbook/notebook/)의 GitHub Pages 배포 상태입니다.
 
 ## 같은 소스로 검증하기

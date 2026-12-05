@@ -1,6 +1,8 @@
 # python-study
 
-NumPy 선형 회귀 튜닝 실험의 설치 및 검증 방법입니다.
+[![실험 재현 검증](https://github.com/sta2026/python-sketchbook/actions/workflows/verify-experiment.yml/badge.svg?branch=main)](https://github.com/sta2026/python-sketchbook/actions/workflows/verify-experiment.yml)
+
+NumPy 선형 회귀 튜닝 실험의 설치 및 검증 방법입니다. 위 배지는 GitHub Actions에서 실험을 다시 실행하고 검증 기록과 결과를 대조한 상태를 나타냅니다.
 
 ## 같은 소스로 검증하기
 

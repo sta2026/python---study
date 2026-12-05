@@ -30,3 +30,8 @@ PowerShell에서 저장소 루트의 `py work_status.py`를 실행하거나 VS C
 ![Python 100% language bar](docs/languages.svg)
 
 [Python 100%](https://api.github.com/repos/sta2026/python-sketchbook/languages) · GitHub 집계 (2026.12.06 기준)
+
+---
+
+## 🛠 사용 언어
+- ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)

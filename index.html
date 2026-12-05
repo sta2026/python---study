@@ -4,20 +4,26 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <title>잿빛 옥상 · 영상시</title>
-  <style>
-    html, body { margin: 0; background: #080808; }
-    main { min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; }
-    video { display: block; width: min(100%, 1440px); max-height: 100vh; max-height: 100dvh; }
-  </style>
+  <meta name="description" content="〈잿빛 옥상〉, 열두 장면으로 쓴 90초짜리 무음 영상시">
+  <title>잿빛 옥상 · 0과 1 사이</title>
+  <link rel="stylesheet" href="editorial/archive.css">
 </head>
-<body>
-  <main>
-    <video aria-label="잿빛 옥상, 90초 무음 영상시" width="1440" style="height: auto"
-           controls autoplay muted playsinline preload="auto">
-      <source src="grey-rooftop.mp4" type="video/mp4">
-      <a href="grey-rooftop.mp4">〈잿빛 옥상〉 MP4 열기</a>
-    </video>
+<body class="film">
+  <header class="shell bar"><a class="wordbar" href="notebook/">0 / 1</a><a class="eyebrow" href="notebook/">작업 목록 ↗</a></header>
+  <main class="shell">
+    <header class="intro">
+      <p class="eyebrow intro-label">02 / FILM</p>
+      <h1>잿빛 옥상</h1>
+      <p>열두 장면 · 90초 · 무음</p>
+    </header>
+    <figure>
+      <video aria-label="잿빛 옥상, 90초 무음 영상시" width="1440" height="1080" controls playsinline preload="metadata" poster="editorial/rooftop-still.jpg">
+        <source src="grey-rooftop.mp4" type="video/mp4">
+        <a href="grey-rooftop.mp4">〈잿빛 옥상〉 MP4 열기</a>
+      </video>
+      <figcaption>파이썬으로 그린 열두 장면에 시구를 얹었다. 소리 없이 컷과 자막의 간격으로 호흡을 만들었다. 장면별 스틸컷과 완성 영상을 다시 뽑을 수 있도록 렌더링 코드를 남겼다.</figcaption>
+    </figure>
+    <footer class="folio"><span>제작 과정에 AI 활용</span><a href="https://github.com/sta2026/python-sketchbook/tree/poetry-film/poetry-film">장면과 렌더링 코드 ↗</a></footer>
   </main>
 </body>
 </html>

@@ -1,32 +1,53 @@
 <!doctype html>
 <html lang="ko">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="sta2026의 파이썬 실험과 영상시를 모은 작업 노트">
-<title>0과 1 사이 · 작업 노트</title>
-<style>
-:root { color-scheme:light; --paper:#f6f2e8; --ink:#222820; --line:#b6bbac; --accent:#3e583a }
-* { box-sizing:border-box }
-body { margin:0; background:var(--paper); color:var(--ink); font-family:"Work Sans","Malgun Gothic",sans-serif; line-height:1.65; word-break:keep-all }
-main { width:min(960px,90%); margin:auto; padding:clamp(32px,6vw,80px) 0 }
-header { border-bottom:2px solid var(--ink); padding-bottom:2rem }
-header a { font:600 1rem monospace }
-h1 { font:600 clamp(3rem,10vw,6.8rem)/1.1 "Noto Serif KR",Batang,serif; letter-spacing:-.065em; margin:.65em 0 .2em }
-h2 { font-size:1.6rem; margin:.2rem 0 }
-p { margin:.5rem 0 1rem }
-a { color:var(--accent); text-underline-offset:4px }
-a:focus-visible { outline:3px solid var(--accent); outline-offset:4px }
-section { display:grid; grid-template-columns:minmax(12rem,1fr) 2fr; gap:2rem; padding:2.2rem 0; border-bottom:1px solid var(--line) }
-video { width:100%; display:block; aspect-ratio:4/3; background:#111; margin:1rem 0 }
-nav { display:flex; gap:1.4rem; flex-wrap:wrap }
-@media(max-width:640px) { section { grid-template-columns:1fr; gap:.4rem } }
-</style>
-<main>
-<header><a href="https://github.com/sta2026">sta2026 / GitHub</a>
-<h1>0과 1 사이</h1><p>궁금한 게 생기면 코드로 만들어 봅니다.</p></header>
-<section><h2>파이썬 실험</h2><div><p>학습률과 반복 횟수를 바꾸면 오차가 얼마나 달라질까? 아홉 가지 조합을 검증 데이터로 비교하고, 고른 조합을 별도 데이터로 한 번 더 평가했습니다.</p>
-<nav aria-label="파이썬 실험"><a href="https://github.com/sta2026/python---study#readme">실험 다시 실행하기</a><a href="https://github.com/sta2026/python---study/tree/main/exercises">기초 연습 코드</a></nav></div></section>
-<section><h2>잿빛 옥상</h2><div><p>열두 장면으로 쓴 90초짜리 무음 영상시. 파이썬으로 장면을 그리고 그 위에 시구를 얹었습니다.</p>
-<video controls playsinline preload="metadata" aria-label="잿빛 옥상, 무음 영상시"><source src="../grey-rooftop.mp4#t=2" type="video/mp4"></video>
-<nav aria-label="영상시"><a href="../">영상 전용 페이지</a><a href="https://github.com/sta2026/python---study/tree/poetry-film/poetry-film">장면과 렌더링 코드</a></nav></div></section>
-</main></html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="sta2026의 작업을 모은 개인 아카이브">
+  <title>0과 1 사이 · 작업 노트</title>
+  <link rel="stylesheet" href="../editorial/archive.css">
+</head>
+<body>
+  <div class="tide">
+  <header class="shell bar">
+    <a class="wordbar" href="./" aria-label="0과 1 사이, 작업 노트 홈">0 / 1</a>
+    <a class="eyebrow" href="https://github.com/sta2026">GitHub ↗</a>
+  </header>
+    <header class="shell intro">
+      <p class="eyebrow intro-label">STA2026 / ARCHIVE</p>
+      <h1 class="site-title">0과 1 사이</h1>
+      <p>낭만을 실현하는 공간</p>
+    </header>
+  </div>
+  <main class="shell">
+    <section aria-labelledby="works-title">
+      <header class="list-head eyebrow"><h2 id="works-title">작업물</h2></header>
+      <ol class="works" role="list">
+        <li class="work-row">
+          <div class="work-meta"><span class="row-num" aria-hidden="true">01</span><p class="tag" lang="en">Python / Experiment</p></div>
+          <div class="work-title"><h3>파이썬 실험 기록</h3></div>
+          <div class="work-copy">
+            <p>학습률과 반복 횟수를 바꿔 모델의 오차를 비교했다. 검증에서 고른 설정은 학습과 선택에 쓰지 않은 데이터로 한 번 더 평가했다.</p>
+            <nav class="work-actions" aria-label="파이썬 실험"><a href="https://github.com/sta2026/python-sketchbook#readme">실행 방법 ↗</a><a href="https://github.com/sta2026/python-sketchbook/tree/main/exercises">연습 코드 ↗</a></nav>
+          </div>
+        </li>
+        <li class="work-row">
+          <div class="work-meta"><span class="row-num" aria-hidden="true">02</span><p class="tag" lang="en">Film / 01:30</p></div>
+          <div class="work-title"><h3>잿빛 옥상</h3></div>
+          <div class="work-copy">
+            <p>파이썬으로 그린 열두 장면에 시구를 얹었다. 소리 없이 컷과 자막의 간격으로 호흡을 만들었다. 장면별 스틸컷과 완성 영상을 다시 뽑을 수 있도록 렌더링 코드를 남겼다.</p>
+            <nav class="work-actions" aria-label="영상시"><a href="../">영상 보기 ↗</a><a href="https://github.com/sta2026/python-sketchbook/tree/poetry-film/poetry-film">제작 코드 ↗</a></nav>
+            <figure class="work-media">
+              <video controls playsinline preload="none" width="1440" height="1080" poster="../editorial/rooftop-still.jpg" aria-label="잿빛 옥상, 90초 무음 영상시">
+                <source src="../grey-rooftop.mp4" type="video/mp4">
+                <a href="../grey-rooftop.mp4">〈잿빛 옥상〉 영상 파일 열기</a>
+              </video>
+            </figure>
+          </div>
+        </li>
+      </ol>
+    </section>
+  </main>
+  <footer class="shell folio"><span>0과 1 사이</span><a href="https://github.com/sta2026/between-0-and-1">저장소 ↗</a></footer>
+</body>
+</html>

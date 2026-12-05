@@ -1,16 +1,16 @@
 # python-study
 
-[![실험 재현 검증](https://github.com/sta2026/python-sketchbook/actions/workflows/verify-experiment.yml/badge.svg?branch=main)](https://github.com/sta2026/python-sketchbook/actions/workflows/verify-experiment.yml)
+[![실험 재현 검증](https://github.com/sta2026/python-sketchbook/actions/workflows/verify-experiment.yml/badge.svg?branch=main)](https://github.com/sta2026/python-sketchbook/actions/workflows/verify-experiment.yml) [![사이트 배포](https://github.com/sta2026/python-sketchbook/actions/workflows/pages/pages-build-deployment/badge.svg?branch=gh-pages)](https://github.com/sta2026/python-sketchbook/actions/workflows/pages/pages-build-deployment)
 
-NumPy 선형 회귀 튜닝 실험의 설치 및 검증 방법입니다. 위 배지는 GitHub Actions에서 실험을 다시 실행하고 검증 기록과 결과를 대조한 상태를 나타냅니다.
+NumPy 선형 회귀 튜닝 실험의 설치 및 검증 방법입니다. 첫 배지는 실험 재현 검증, 두 번째 배지는 [작업 노트](https://sta2026.github.io/python-sketchbook/notebook/)의 GitHub Pages 배포 상태입니다.
 
 ## 같은 소스로 검증하기
 
 Git과 Python 3.14(64비트)가 설치된 새 Windows 환경에서는 PowerShell에서 다음을 실행한다. 가상환경을 활성화할 필요 없이 해당 Python을 직접 호출한다.
 
 ```powershell
-git clone https://github.com/sta2026/python---study.git
-cd python---study
+git clone https://github.com/sta2026/python-sketchbook.git
+cd python-sketchbook
 py -3.14 -m venv .venv
 .\.venv\Scripts\python.exe -m pip --isolated install --index-url https://pypi.org/simple --only-binary=:all: -r requirements.txt
 .\.venv\Scripts\python.exe -m pip check
